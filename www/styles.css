@@ -1,0 +1,50 @@
+:root{--bg:#121212;--card:#1e1e1e;--bd:#333;--tx:#e0e0e0;--tx2:#9e9e9e;--ac:#ff0000;--ac2:#ff3333;--bad:#e53935;--ok:#43a047;--warn:#fb8c00}
+*{box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--tx);max-width:650px;margin:0 auto;line-height:1.5;
+  padding:calc(12px + env(safe-area-inset-top)) calc(12px + env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom)) calc(12px + env(safe-area-inset-left))}
+@media(min-width:700px){body{padding-top:40px;padding-bottom:40px}}
+.container{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:16px;box-shadow:0 4px 12px rgba(0,0,0,.5)}
+@media(min-width:700px){.container{padding:24px}}
+.header-box{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:20px;border-bottom:1px solid var(--bd);padding-bottom:16px}
+.brand-top{display:flex;justify-content:space-between;align-items:center;width:100%;margin-bottom:12px}
+.emblem{width:120px;height:120px;border-radius:50%;object-fit:cover;border:2px solid var(--ac);box-shadow:0 0 12px rgba(255,0,0,.4);margin:10px 0}
+.subtitle{font-size:15px;color:var(--tx);font-weight:600;letter-spacing:.5px;margin-top:4px}
+.badge{font-size:11px;background:#3c1010;color:#ff8a80;border:1px solid #5a1e1e;padding:4px 8px;border-radius:4px;letter-spacing:.5px;white-space:nowrap}
+.tabs{display:flex;gap:10px;margin-bottom:16px;border-bottom:1px solid var(--bd);padding-bottom:10px;flex-wrap:wrap}
+.tab-btn{background:none;border:none;color:var(--tx2);font-size:16px;font-weight:bold;cursor:pointer;padding:6px 12px;min-height:44px;border-radius:4px}
+.tab-btn:hover{background:#2a2a2a;color:var(--tx)}
+.tab-btn.active{background:var(--ac);color:#fff}
+.section{display:none}.section.active{display:block}
+label{display:block;margin-bottom:6px;font-size:14px;color:var(--tx2)}
+.password-group{display:flex;gap:8px;margin-bottom:6px}
+.password-group input{margin-bottom:0!important}
+input[type=password],input[type=text],textarea,input[type=file]{width:100%;background:#121212;color:var(--tx);border:1px solid var(--bd);border-radius:4px;padding:10px;min-height:44px;font-family:monospace;font-size:16px;margin-bottom:16px}
+textarea{resize:vertical;min-height:100px}
+input[type=file]{padding:8px;cursor:pointer;font-size:14px}
+.hint{font-size:12px;color:var(--tx2);min-height:18px;margin-bottom:14px}
+.hint.nomargin{margin-bottom:0}
+.hint.weak{color:var(--bad)}.hint.fair{color:var(--warn)}.hint.strong{color:var(--ok)}
+.generator-box{background:#171717;border:1px dashed var(--bd);padding:12px;border-radius:6px;margin-bottom:20px}
+.generator-row{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.generator-row input[type=text]{margin-bottom:0;font-size:13px;background:#0d0d0d}
+button{background:var(--ac);color:#fff;border:none;border-radius:4px;padding:10px 16px;min-height:44px;font-size:14px;font-weight:bold;cursor:pointer;transition:background .2s}
+button:hover{background:var(--ac2)}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--ac2);outline-offset:2px}
+button:disabled{opacity:.5;cursor:wait}
+.gen-btn,.toggle-btn{white-space:nowrap}
+.gen-btn.copied{background:var(--ok)}
+.toggle-btn{background:#2a2a2a;color:var(--tx2);font-size:13px;padding:0 14px;min-width:64px}
+.toggle-btn:hover{background:#3a3a3a;color:var(--tx)}
+.clear-btn{background:#333;color:var(--tx);width:100%;margin-bottom:20px;font-size:13px}
+.clear-btn:hover{background:#444;color:#fff}
+.alt{background:#37474f}.alt:hover{background:#455a64}
+.gen-options{display:flex;gap:6px 15px;font-size:13px;color:var(--tx2);align-items:center;flex-wrap:wrap}
+.gen-options label{display:inline-flex;align-items:center;gap:6px;margin-bottom:0;cursor:pointer;min-height:36px}
+.gen-options input[type=checkbox]{width:20px;height:20px}
+#opt-length{width:64px;min-height:36px;background:#0d0d0d;color:#fff;border:1px solid #333;border-radius:3px;padding:2px 4px;text-align:center;margin:0;font-size:14px}
+.row{display:flex;gap:10px}.row button{flex:1;width:100%;padding:12px 20px;font-size:15px}
+.status{margin-top:10px;font-size:13px;text-align:center;min-height:20px}
+.status.success{color:var(--ok)}.status.error{color:var(--bad)}
+.keyfile-box{background:#151515;border:1px solid var(--bd);padding:10px;border-radius:4px;margin-bottom:16px}
+.keyfile-box input[type=file]{margin-bottom:8px}
+.offscreen{position:fixed;left:-9999px;top:0;opacity:0}
